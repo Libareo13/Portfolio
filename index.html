@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libareo Barbour | Portfolio</title>
+  <meta name="description" content="Libareo Barbour — Computer Programming Student at George Brown College" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Mono:wght@300;400;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- nav -->
+<nav id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <div class="nav-logo">LB<span>.</span>portfolio</div>
+      <div class="nav-links">
+        <a href="#bio">Personal</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#work">Academic Work</a>
+        <a href="#capstone">Capstone</a>
+        <a href="#professional">Professional</a>
+      </div>
+      <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#bio">Personal</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#work">Academic Work</a>
+    <a href="#capstone">Capstone</a>
+    <a href="#professional">Professional</a>
+  </div>
+</nav>
+
+<!-- hero -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">George Brown College &nbsp;·&nbsp; Portfolio</div>
+      <h1 class="hero-name">
+        Libareo
+        <span class="accent">Barbour.</span>
+      </h1>
+      <div class="hero-title">
+        <span id="typed"></span><span style="color:var(--amber);animation:blink 1s step-end infinite;">|</span>
+      </div>
+      <p class="hero-desc">
+        Computer Programming diploma student at George Brown College — building full-stack apps,
+        mobile projects, and machine learning models. Coming from a sales background and now focused on writing good code.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#bio">View Portfolio</a>
+        <a class="btn btn-outline" href="https://github.com/Libareo13" target="_blank">⇗ GitHub</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">6<span>+</span></div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div>
+          <div class="stat-num">10<span>+</span></div>
+          <div class="stat-label">Technologies</div>
+        </div>
+        <div>
+          <div class="stat-num">4</div>
+          <div class="stat-label">Core Courses</div>
+        </div>
+        <div>
+          <div class="stat-num">GBC</div>
+          <div class="stat-label">Dean's List</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- about me -->
+<section id="bio" class="section">
+  <div class="container">
+    <span class="label">01 — Personal Data</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">About Me</h2>
+    <p class="section-sub fade-in">Who I am, where I came from, and what I'm working toward.</p>
+
+    <div class="bio-grid">
+      <div class="bio-text fade-in">
+        <p>
+          Hey, I'm <strong style="color:var(--text)">Libareo Barbour</strong> — a Computer Programming student at
+          George Brown College in Toronto. I didn't start in tech. I spent a few years working in sales and grocery retail,
+          which honestly taught me a lot: how to talk to people, how to stay calm when things go sideways, and how to actually
+          listen to what someone needs before jumping to a solution.
+        </p>
+        <p>
+          At some point I started tinkering with code on the side — took the Udemy Web Dev Bootcamp, liked it, and decided
+          to go all in. Enrolled at GBC, made the Dean's List, and since then I've been building things I'm actually proud of:
+          a microservices grocery app with my capstone team, a SwiftUI game for mobile class, deep learning labs in Python,
+          and a bunch of full-stack stuff using Node, React, and GraphQL.
+        </p>
+        <p>
+          I'm looking for a junior developer role where I can keep learning fast, contribute right away, and work with
+          people who care about what they're building. If that sounds like your team, let's talk.
+        </p>
+      </div>
+      <div class="bio-aside fade-in">
+
+        <!-- profile photo - add your image to assets/profile.jpg -->
+        <div class="profile-img-wrap">
+          <img src="assets/profile.jpg" alt="Libareo Barbour" class="profile-img"
+               onerror="this.parentElement.style.display='none'" />
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-card-title">Contact &amp; Links</div>
+          <div class="contact-row"><span class="contact-icon">📍</span> Toronto, Ontario, Canada</div>
+          <div class="contact-row"><span class="contact-icon">🎓</span> George Brown College — ID: 101499536</div>
+          <div class="contact-row"><span class="contact-icon">⌨️</span> Computer Programming Diploma</div>
+          <div class="contact-row"><span class="contact-icon">🐙</span>
+            <a href="https://github.com/Libareo13" target="_blank">github.com/Libareo13</a>
+          </div>
+          <div class="contact-row"><span class="contact-icon">💼</span>
+            <a href="https://www.linkedin.com/in/libareo-barbour/" target="_blank">LinkedIn Profile</a>
+          </div>
+        </div>
+        <div class="bio-card">
+          <div class="bio-card-title">Technical Skills</div>
+          <div class="skill-grid">
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">TypeScript</span>
+            <span class="skill-chip">React</span>
+            <span class="skill-chip">Node.js</span>
+            <span class="skill-chip">Swift / SwiftUI</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">C#</span>
+            <span class="skill-chip">GraphQL</span>
+            <span class="skill-chip">MongoDB</span>
+            <span class="skill-chip">Redis</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">TensorFlow / Keras</span>
+            <span class="skill-chip">Socket.io</span>
+            <span class="skill-chip">HTML / CSS</span>
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">JWT</span>
+            <span class="skill-chip">Apollo Server</span>
+            <span class="skill-chip">Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- resume -->
+<section id="resume" class="section">
+  <div class="container">
+    <span class="label">01b — Personal Data</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Résumé</h2>
+    <div class="print-btn-wrap fade-in">
+      <button class="btn btn-outline" onclick="printResume()">🖨 Print / Download</button>
+    </div>
+    <div class="resume-layout fade-in">
+      <div class="resume-sidebar">
+        <div class="resume-block">
+          <div class="resume-block-title">Contact</div>
+          <div style="font-family:var(--mono);font-size:0.78rem;color:var(--muted);line-height:2;">
+            Toronto, ON, Canada<br>
+            github.com/Libareo13<br>
+            Student ID: 101499536<br>
+            George Brown College
+          </div>
+        </div>
+        <div class="resume-block">
+          <div class="resume-block-title">Technical Skills</div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>JavaScript / TS</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>React / Node.js</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Swift / SwiftUI</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Python / TensorFlow</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>MongoDB / Redis</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-label"><span>Docker / DevOps</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65%"></div></div>
+          </div>
+        </div>
+        <div class="resume-block">
+          <div class="resume-block-title">Education</div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Computer Programming Diploma</div>
+            <div class="resume-entry-sub">George Brown College</div>
+            <div class="resume-entry-date">2023 – 2025 (Expected)</div>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Web Dev Bootcamp Certificate</div>
+            <div class="resume-entry-sub">Udemy</div>
+            <div class="resume-entry-date">January 2025</div>
+          </div>
+        </div>
+        <div class="resume-block">
+          <div class="resume-block-title">Awards</div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">🏅 Dean's List</div>
+            <div class="resume-entry-sub">George Brown College</div>
+            <div class="resume-entry-date">2024–2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-main">
+        <div class="resume-block">
+          <div class="resume-block-title">Summary</div>
+          <p style="font-size:0.88rem;color:var(--muted);line-height:1.8;">
+            Computer Programming student at George Brown College with a background in retail management and sales.
+            Built full-stack web apps, an iOS game in SwiftUI, microservices with Docker and Redis, and deep learning models
+            in Keras. Dean's List recipient. Fast learner, strong communicator, looking for a junior dev role.
+          </p>
+        </div>
+        <div class="resume-block">
+          <div class="resume-block-title">Projects</div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Smart Grocery Tracker — Capstone</div>
+            <div class="resume-entry-sub">COMP3123 | George Brown College</div>
+            <div class="resume-entry-date">Winter 2026</div>
+            <ul>
+              <li>Built the Item Service microservice — handles CRUD, Redis expiry tracking, and event publishing</li>
+              <li>Worked with a team of 5 using MongoDB Atlas, Docker, and JWT auth</li>
+              <li>Wrote unit tests with Jest and Testcontainers</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Employee Management System</div>
+            <div class="resume-entry-sub">COMP3133 Full-Stack Development</div>
+            <div class="resume-entry-date">Winter 2025</div>
+            <ul>
+              <li>GraphQL API with Apollo Server, MongoDB Atlas, and Cloudinary for photo uploads</li>
+              <li>JWT auth across REST and GraphQL endpoints</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">SwiftUI Prime Number Game</div>
+            <div class="resume-entry-sub">COMP3097 Mobile Development</div>
+            <div class="resume-entry-date">Winter 2025</div>
+            <ul>
+              <li>iOS game with 5-second timer, score tracking, and alert dialogs built in SwiftUI</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">IMDB Sentiment Analysis</div>
+            <div class="resume-entry-sub">COMP3132 Deep Learning</div>
+            <div class="resume-entry-date">Winter 2025</div>
+            <ul>
+              <li>Binary classifier on IMDB reviews using Keras/TensorFlow</li>
+              <li>Compared models with and without L2 regularization — reduced overfitting by ~18%</li>
+            </ul>
+          </div>
+        </div>
+        <div class="resume-block">
+          <div class="resume-block-title">Work Experience</div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Brand Development &amp; Retail Coordinator</div>
+            <div class="resume-entry-sub">IQ Bars — Toronto, ON</div>
+            <div class="resume-entry-date">2024 – Present</div>
+            <ul>
+              <li>Got the product into Harvest Wagon and a few other Toronto stores</li>
+              <li>Handled social media and LinkedIn content for product launches</li>
+            </ul>
+          </div>
+          <div class="resume-entry">
+            <div class="resume-entry-title">Grocery Retail Manager</div>
+            <div class="resume-entry-sub">Various — Toronto, ON</div>
+            <div class="resume-entry-date">2020 – 2023</div>
+            <ul>
+              <li>Managed store operations and a small team, hit sales targets consistently</li>
+              <li>Built habits around communication and staying organized under pressure</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- cover letter -->
+<section id="coverletter" class="section">
+  <div class="container">
+    <span class="label">01c — Personal Data</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Cover Letter</h2>
+    <p class="section-sub fade-in">Sample cover letter for a junior developer position.</p>
+    <div class="letter-paper fade-in">
+      <div class="letter-header">
+        <div class="letter-sender">
+          <strong>Libareo Barbour</strong><br>
+          Toronto, Ontario, Canada<br>
+          github.com/Libareo13<br>
+          linkedin.com/in/libareo-barbour
+        </div>
+        <div class="letter-date">March 2026</div>
+      </div>
+      <div style="margin-bottom:1.5rem;font-size:0.88rem;color:var(--muted);font-family:var(--mono);">
+        Hiring Manager<br>
+        [Company Name]<br>
+        Toronto, ON
+      </div>
+      <p class="letter-salutation">Dear Hiring Manager,</p>
+      <p>
+        I'm a final-year Computer Programming student at George Brown College applying for a junior developer role.
+        I made the Dean's List this year and I've spent the last two semesters building real projects — not just
+        assignments, but things I actually had to think through and debug at 11pm. A microservices grocery app,
+        an iOS game in SwiftUI, deep learning models in Keras, and a full GraphQL backend with JWT auth and Cloudinary.
+      </p>
+      <p>
+        Before GBC I worked in grocery retail and sales for a few years. That background taught me something I think
+        matters in development: how to actually listen to what someone needs instead of just jumping to a solution,
+        and how to stay level-headed when something isn't working. I bring that to every project I work on.
+      </p>
+      <p>
+        I'm looking for a place where I can learn fast and contribute from day one. I don't expect to know everything —
+        I just want to be somewhere that cares about building good things and isn't afraid to show junior devs how it's done.
+        I think your team could be that place and I'd love to talk about it.
+      </p>
+      <p>Thank you for taking the time to read this.</p>
+      <div class="letter-closing">
+        Sincerely,<br>
+        <div class="letter-sig">Libareo Barbour</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- philosophy -->
+<section id="philosophy" class="section">
+  <div class="container">
+    <span class="label">01d — Philosophy &amp; Career Goals</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Statement of Career Goal</h2>
+    <div class="philosophy-quote fade-in">
+      "We are the facilitators of our own creative evolution."<br>
+      <span style="font-size:0.9rem;color:var(--muted)">— Bill Hicks</span>
+    </div>
+    <div class="philosophy-body fade-in">
+      <p>
+        I didn't come from a computer science background. I came from sales floors and stockrooms, and I made a
+        conscious decision a few years ago to change direction. That decision wasn't easy, but it was mine. When
+        I think about what motivates me in software development, it's not just the technical side — it's the fact
+        that I chose this, and every time I ship something that works, it confirms that choice was right. I believe
+        the best version of yourself is built through the work you actually show up and do, not the work you plan to do someday.
+        That's what the Bill Hicks quote means to me — you shape your own growth, nobody else does it for you.
+      </p>
+      <p>
+        Short term, I want to graduate, land a junior dev role, and get really good at what I do. Long term, I want
+        to lead projects and eventually teams — building things at the intersection of technology and real human needs,
+        whether that's in health, education, food systems, or something I haven't thought of yet. I know I'm early in
+        this career and I have a lot to learn. That doesn't bother me. What bothers me is the idea of not growing.
+        So I keep building, keep breaking things, and keep figuring it out.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- credentials -->
+<section id="credentials" class="section">
+  <div class="container">
+    <span class="label">02 — Academic Credentials</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Certificates &amp; Awards</h2>
+    <p class="section-sub fade-in">Formal qualifications and recognition from my time at GBC.</p>
+    <div class="creds-grid">
+      <div class="cred-card fade-in">
+        <div class="cred-icon">🎓</div>
+        <div class="cred-title">Computer Programming Diploma</div>
+        <div class="cred-org">George Brown College — Toronto, ON</div>
+        <div class="cred-date">Expected: Winter 2025</div>
+        <div class="cred-badge">In Progress</div>
+      </div>
+      <div class="cred-card fade-in">
+        <div class="cred-icon">🏅</div>
+        <div class="cred-title">Dean's List Recognition</div>
+        <div class="cred-org">George Brown College</div>
+        <div class="cred-date">2024–2025</div>
+        <div class="cred-badge" style="background:var(--teal-dim);border-color:var(--teal);color:var(--teal);">Award</div>
+      </div>
+      <div class="cred-card fade-in">
+        <div class="cred-icon">📜</div>
+        <div class="cred-title">Web Development Bootcamp</div>
+        <div class="cred-org">Udemy — Online</div>
+        <div class="cred-date">Completed: January 2025</div>
+        <div class="cred-badge" style="background:var(--teal-dim);border-color:var(--teal);color:var(--teal);">Certified</div>
+      </div>
+    </div>
+    <h3 style="font-size:1.2rem;margin:3rem 0 1rem;font-family:var(--mono);color:var(--muted);letter-spacing:0.05em;">Courses</h3>
+    <div class="courses-grid">
+      <div class="course-card fade-in"><span class="course-code">COMP3133</span><div class="course-name">Full-Stack Development I</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3097</span><div class="course-name">Mobile App Development — iOS</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3132</span><div class="course-name">Applied Deep Learning</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3123</span><div class="course-name">Capstone Project</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3133 L06</span><div class="course-name">TypeScript ES6, Classes &amp; Modules</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3133 L04</span><div class="course-name">Mongoose Validation &amp; Postman</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3133 L05</span><div class="course-name">GraphQL Apollo Server</div></div>
+      <div class="course-card fade-in"><span class="course-code">COMP3132 W06</span><div class="course-name">Reuters &amp; Boston Housing NN Labs</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- academic work -->
+<section id="work" class="section">
+  <div class="container">
+    <span class="label">03 — Academic Work</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Work Samples</h2>
+    <p class="section-sub fade-in">Projects I built during my program at George Brown College.</p>
+    <div class="projects-grid">
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p1">🛒</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">Node.js</span><span class="project-tag">React</span><span class="project-tag">MongoDB</span><span class="project-tag">Redis</span><span class="project-tag">Docker</span></div>
+          <div class="project-name">Smart Grocery Tracker</div>
+          <div class="project-desc">Capstone project — a microservices grocery app built with a team of 5. I owned the Item Service: CRUD endpoints, Redis expiry tracking, event publishing, and the Jest test suite.</div>
+          <div class="project-links"><a class="project-link" href="https://github.com/KamelBaalbaki/grocery-tracker-system" target="_blank">GitHub ↗</a></div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p2">👥</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">GraphQL</span><span class="project-tag">Apollo Server</span><span class="project-tag">MongoDB</span><span class="project-tag">JWT</span><span class="project-tag">Cloudinary</span></div>
+          <div class="project-name">Employee Management System</div>
+          <div class="project-desc">Full-stack app with a GraphQL API, JWT authentication, and Cloudinary photo uploads. Full CRUD for employees and departments.</div>
+          <div class="project-links"><a class="project-link" href="https://github.com/Libareo13/COMP3133_101499536_Assignment1" target="_blank">GitHub ↗</a></div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p3">📱</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">Swift</span><span class="project-tag">SwiftUI</span><span class="project-tag">iOS</span><span class="project-tag">Xcode</span></div>
+          <div class="project-name">Prime Number Game — iOS</div>
+          <div class="project-desc">iOS game in SwiftUI with a 5-second countdown, score tracking, and alert dialogs. Built and committed across a GBC Cloud VM and my Windows machine.</div>
+          <div class="project-links"><a class="project-link" href="https://github.com/Libareo13/COMP3097_Labtest1" target="_blank">GitHub ↗</a></div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p4">🧠</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">TensorFlow</span><span class="project-tag">Keras</span><span class="project-tag">Google Colab</span></div>
+          <div class="project-name">IMDB Sentiment Analysis</div>
+          <div class="project-desc">Deep learning classifier on the IMDB dataset. Compared a baseline model against an L2-regularized version — cut overfitting by about 18%.</div>
+          <div class="project-links"><span class="project-link" style="color:var(--muted);">COMP3132 LabWeek09</span></div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p5">💬</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">Socket.io</span><span class="project-tag">Node.js</span><span class="project-tag">Express</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-name">Real-Time Chat App</div>
+          <div class="project-desc">Chat app with Socket.io. Users can create rooms, broadcast messages, or send private messages — no page refresh needed.</div>
+          <div class="project-links"><span class="project-link" style="color:var(--muted);">COMP3133 Lab</span></div>
+        </div>
+      </div>
+
+      <div class="project-card fade-in">
+        <div class="project-thumb p6">⌨️</div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">TypeScript</span><span class="project-tag">ES6+</span><span class="project-tag">OOP</span><span class="project-tag">Modules</span></div>
+          <div class="project-name">TypeScript OOP Lab</div>
+          <div class="project-desc">Multi-file TypeScript project covering ES6 classes, access modifiers, inheritance, and module imports. Focused on keeping things clean and properly typed.</div>
+          <div class="project-links"><a class="project-link" href="https://github.com/Libareo13/Lab06_101499536" target="_blank">GitHub ↗</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- capstone -->
+<section id="capstone" class="section">
+  <div class="container">
+    <span class="label">03b — Capstone</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Smart Grocery Tracker</h2>
+    <p class="section-sub fade-in">COMP3123 — George Brown College, Winter 2025</p>
+
+    <div class="capstone-hero fade-in">
+      <div class="capstone-badge">🛒</div>
+      <div class="capstone-meta">
+        <h3>Smart Grocery Tracker</h3>
+        <p>A microservices grocery management system — React frontend, Node.js services, MongoDB Atlas, Redis, Docker, JWT auth. Built with my team of 5 under Professor Laily Ajellu.</p>
+        <div style="margin-top:0.75rem;display:flex;flex-wrap:wrap;gap:6px;">
+          <span class="tag amber">Microservices</span>
+          <span class="tag teal">Team of 5</span>
+          <span class="tag">Winter 2025</span>
+          <span class="tag">COMP3123</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="capstone-tabs fade-in">
+      <button class="ctab active" data-tab="ct-summary">Summary</button>
+      <button class="ctab" data-tab="ct-vision">Vision</button>
+      <button class="ctab" data-tab="ct-reqs">Requirements</button>
+      <button class="ctab" data-tab="ct-plan">Project Plan</button>
+      <button class="ctab" data-tab="ct-design">Design</button>
+      <button class="ctab" data-tab="ct-wireframes">Wireframes</button>
+      <button class="ctab" data-tab="ct-status">Status Reports</button>
+      <button class="ctab" data-tab="ct-impl">Implementation</button>
+    </div>
+
+    <div class="ctab-content active" id="ct-summary">
+      <div class="cap-section">
+        <h4>Project Summary</h4>
+        <p>The Smart Grocery Tracker helps users track their grocery inventory and expiry dates to reduce food waste. Each service is independently deployable, communicates over REST and an event bus, and runs in Docker containers.</p>
+        <br>
+        <p><strong style="color:var(--text)">My part:</strong> I owned the Item Service — CRUD operations, Redis TTL-based expiry tracking, event publishing, and the Jest + Testcontainers test suite.</p>
+        <br>
+        <p><strong style="color:var(--text)">Team:</strong> Alisha Adhikari, Kamel Baalbaki, Thomas del Mundo, Emre Kadioglu, Libareo Barbour</p>
+        <p><strong style="color:var(--text)">Supervisor:</strong> Professor Laily Ajellu</p>
+      </div>
+      <div class="arch-diagram">
+        <div class="arch-node"><div class="icon">⚛️</div><div class="name">React Frontend</div><div class="detail">Port 3000</div></div>
+        <div class="arch-node"><div class="icon">🔐</div><div class="name">Auth Service</div><div class="detail">JWT / Port 4001</div></div>
+        <div class="arch-node"><div class="icon">🛒</div><div class="name">Item Service</div><div class="detail">Redis / Port 4002</div></div>
+        <div class="arch-node"><div class="icon">🗃️</div><div class="name">MongoDB Atlas</div><div class="detail">Cloud DB</div></div>
+        <div class="arch-node"><div class="icon">⚡</div><div class="name">Redis Cache</div><div class="detail">Expiry Tracking</div></div>
+        <div class="arch-node"><div class="icon">🐳</div><div class="name">Docker Compose</div><div class="detail">Orchestration</div></div>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-vision">
+      <div class="cap-section">
+        <h4>Project Vision</h4>
+        <p>Most people throw out food because they forgot it was there. The idea was simple: give users a clean interface to track what they have and when it expires, with automatic alerts before things go bad. Redis TTL handles the timing server-side, and the React frontend surfaces the alerts in real time.</p>
+      </div>
+      <div class="cap-section">
+        <h4>What it needed to do</h4>
+        <ul>
+          <li>Track items by category — produce, dairy, pantry, frozen</li>
+          <li>Alert users when something is expiring within 3 days</li>
+          <li>Keep each user's data secure behind JWT-protected endpoints</li>
+          <li>Scale — each service should be able to restart without taking down the whole app</li>
+          <li>Work the same way in dev and production via Docker</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-reqs">
+      <div class="cap-section">
+        <h4>Business Requirements</h4>
+        <ul>
+          <li>BR-1: Users can create, view, update, and delete grocery items</li>
+          <li>BR-2: Each item stores name, category, quantity, purchase date, and expiry date</li>
+          <li>BR-3: Items expiring within 3 days trigger a visual alert</li>
+          <li>BR-4: Users must log in before accessing their data</li>
+          <li>BR-5: If one service goes down, the rest keep running</li>
+        </ul>
+      </div>
+      <div class="cap-section">
+        <h4>Technical Requirements</h4>
+        <ul>
+          <li>TR-1: Item Service exposes REST endpoints for full CRUD</li>
+          <li>TR-2: Expiry data is mirrored in Redis with TTL keys</li>
+          <li>TR-3: All protected routes validate JWT bearer tokens</li>
+          <li>TR-4: Every service is containerized independently in Docker</li>
+          <li>TR-5: Item Service publishes events on item create/delete</li>
+          <li>TR-6: Unit test coverage above 80% on Item Service</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-plan">
+      <div class="cap-section">
+        <h4>Timeline</h4>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-date">Week 1–2</div><div class="tl-text">Kickoff, architecture planning, GitHub setup, Docker config</div></div>
+          <div class="tl-item"><div class="tl-date">Week 3–4</div><div class="tl-text">Auth Service — registration, login, JWT middleware</div></div>
+          <div class="tl-item"><div class="tl-date">Week 5–6</div><div class="tl-text">Item Service — CRUD, MongoDB schema, Redis TTL integration</div></div>
+          <div class="tl-item"><div class="tl-date">Week 7–8</div><div class="tl-text">React frontend — routing, auth flow, item list and forms</div></div>
+          <div class="tl-item"><div class="tl-date">Week 9–10</div><div class="tl-text">Event publishing, cross-service testing, bug fixes</div></div>
+          <div class="tl-item"><div class="tl-date">Week 11–12</div><div class="tl-text">Jest + Testcontainers suite, integration testing, Docker Compose finalization</div></div>
+          <div class="tl-item"><div class="tl-date">Week 13–14</div><div class="tl-text">Review, documentation, final presentation</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-design">
+      <div class="cap-section">
+        <h4>Architecture approach</h4>
+        <p>We split the system into three bounded contexts: Auth, Item Management, and Notifications. Each maps to its own service. MongoDB Atlas is the main data store, Redis acts as an ephemeral expiry index. JWT tokens are issued by the Auth Service and validated independently by each downstream service — stateless by design, so any service can scale horizontally.</p>
+      </div>
+      <div class="cap-section">
+        <h4>Item Service data model</h4>
+        <pre style="font-family:var(--mono);font-size:0.75rem;color:var(--teal);background:var(--bg);padding:1rem;border-radius:4px;overflow-x:auto;line-height:1.8;">{
+  _id:         ObjectId,
+  userId:      String,
+  name:        String,
+  category:    String,
+  quantity:    Number,
+  unit:        String,
+  purchaseDate:Date,
+  expiryDate:  Date,
+  redisKey:    String,
+  createdAt:   Date,
+  updatedAt:   Date
+}</pre>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-wireframes">
+      <div class="cap-section">
+        <h4>UI Wireframes</h4>
+        <div class="wireframe-grid">
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">LOGIN</div>
+            <div class="wf-bar amber"></div>
+            <div class="wf-block" style="height:20px;margin-top:16px;"></div>
+            <div class="wf-block" style="height:20px;"></div>
+            <div class="wf-block" style="height:28px;background:var(--amber-dim);"></div>
+          </div>
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">DASHBOARD</div>
+            <div class="wf-bar amber"></div>
+            <div class="wf-bar short"></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px;">
+              <div class="wf-block"></div><div class="wf-block"></div>
+              <div class="wf-block"></div><div class="wf-block"></div>
+            </div>
+          </div>
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">ITEM LIST</div>
+            <div class="wf-bar amber"></div>
+            <div class="wf-block"></div>
+            <div class="wf-block" style="opacity:0.6;"></div>
+            <div class="wf-block" style="opacity:0.4;"></div>
+          </div>
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">ADD ITEM</div>
+            <div class="wf-bar"></div>
+            <div class="wf-block" style="height:18px;"></div>
+            <div class="wf-block" style="height:18px;"></div>
+            <div class="wf-block" style="height:26px;background:var(--amber-dim);"></div>
+          </div>
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">EXPIRY ALERTS</div>
+            <div class="wf-bar" style="background:rgba(232,88,88,0.4);width:90%;"></div>
+            <div class="wf-block" style="background:rgba(232,88,88,0.2);"></div>
+            <div class="wf-block" style="background:rgba(232,88,88,0.15);opacity:0.7;"></div>
+          </div>
+          <div class="wireframe-box">
+            <div style="font-size:0.65rem;margin-bottom:8px;color:var(--amber);">PROFILE</div>
+            <div style="width:36px;height:36px;border-radius:50%;background:var(--border);margin:0 auto 8px;"></div>
+            <div class="wf-bar" style="margin:0 auto;width:60%;"></div>
+            <div class="wf-block" style="height:18px;margin-top:8px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-status">
+      <div class="cap-section">
+        <h4>Mid-Semester Status — Week 7</h4>
+        <p><strong style="color:var(--text)">Done:</strong></p>
+        <ul>
+          <li>Auth Service working — JWT issuance and middleware in place</li>
+          <li>Item Service CRUD done, Redis TTL integration complete</li>
+          <li>Docker Compose running with all services in dev</li>
+          <li>MongoDB Atlas connected across services</li>
+        </ul>
+        <br>
+        <p><strong style="color:var(--text)">Still in progress:</strong></p>
+        <ul>
+          <li>React frontend — item list and forms about 70% done</li>
+          <li>Event publishing — partial, needs more integration testing</li>
+        </ul>
+        <br>
+        <p><strong style="color:var(--text)">Risk:</strong> Cross-service event consistency under failure — needs more testing before submission.</p>
+      </div>
+      <div class="cap-section">
+        <h4>Final Status — Week 14</h4>
+        <ul>
+          <li>All services working and tested end-to-end</li>
+          <li>Jest + Testcontainers suite above 80% coverage</li>
+          <li>Docker Compose deployment verified</li>
+          <li>Frontend connected to backend, auth flow working</li>
+          <li>Presentation delivered to Professor Ajellu</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ctab-content" id="ct-impl">
+      <div class="cap-section">
+        <h4>Implementation Notes</h4>
+        <p>Item Service is Node.js + Express, Mongoose for MongoDB, ioredis for Redis. The expiry tracking works by setting a Redis key with a TTL equal to the seconds until the item's expiry date. When the key expires, a listener fires and the frontend gets updated.</p>
+        <pre style="font-family:var(--mono);font-size:0.73rem;color:var(--teal);background:var(--bg);padding:1.2rem;border-radius:4px;overflow-x:auto;line-height:1.9;margin-top:0.75rem;">const setExpiryInRedis = async (itemId, expiryDate) => {
+  const secondsUntilExpiry = Math.floor(
+    (new Date(expiryDate) - Date.now()) / 1000
+  );
+  if (secondsUntilExpiry &gt; 0) {
+    await redisClient.set(
+      `item:expiry:${itemId}`,
+      itemId,
+      'EX',
+      secondsUntilExpiry
+    );
+  }
+};</pre>
+      </div>
+      <div class="cap-section">
+        <h4>Testing</h4>
+        <ul>
+          <li>Jest with Testcontainers — spins up a real MongoDB instance per test run</li>
+          <li>Tests cover create, update, delete, TTL setting, and auth middleware</li>
+          <li>Integration tests check JWT validation across services</li>
+          <li>Postman collection for manual endpoint testing</li>
+        </ul>
+      </div>
+      <div class="cap-section">
+        <h4>Stack</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:0.5rem;">
+          <span class="tag amber">React</span><span class="tag amber">Node.js</span><span class="tag amber">Express</span>
+          <span class="tag teal">MongoDB Atlas</span><span class="tag teal">Redis</span><span class="tag teal">Docker</span>
+          <span class="tag">JWT</span><span class="tag">Jest</span><span class="tag">Testcontainers</span><span class="tag">Mongoose</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- professional -->
+<section id="professional" class="section">
+  <div class="container">
+    <span class="label">04 — Professional</span>
+    <div class="divider"></div>
+    <h2 class="section-title fade-in">Professional Background</h2>
+    <p class="section-sub fade-in">Work experience, volunteering, and recognition.</p>
+    <div class="pro-grid">
+      <div class="pro-card fade-in">
+        <h4>Work Experience</h4>
+        <div class="work-entry">
+          <div class="work-title">Tutor &amp; Student Help Desk</div>
+          <div class="work-co">George Brown College — Toronto, ON</div>
+          <div class="work-dates">2024 – Present</div>
+          <div class="work-desc">Help classmates debug their code and understand course concepts. Mostly COMP3133 and COMP3097 students, but I help wherever I can.</div>
+        </div>
+        <div class="work-entry">
+          <div class="work-title">Brand Development &amp; Retail Coordinator</div>
+          <div class="work-co">IQ Bars — Toronto, ON</div>
+          <div class="work-dates">2024 – Present</div>
+          <div class="work-desc">Got IQ Bars into Harvest Wagon and a few other local stores. Handled the product photography and social media side of the launch.</div>
+        </div>
+        <div class="work-entry">
+          <div class="work-title">Grocery Retail Manager</div>
+          <div class="work-co">Various — Toronto, ON</div>
+          <div class="work-dates">2020 – 2023</div>
+          <div class="work-desc">Ran day-to-day store ops, managed a small team, hit targets. The communication and problem-solving skills from this period genuinely transfer to software work.</div>
+        </div>
+      </div>
+      <div>
+        <div class="pro-card fade-in" style="margin-bottom:1.5rem;">
+          <h4>Volunteering</h4>
+          <div class="work-desc">Volunteer at Parkdale Food Bank — food sorting and community distribution. Also help out with peer coding support at GBC when I can.</div>
+        </div>
+        <div class="pro-card fade-in">
+          <h4>Awards</h4>
+          <div style="display:flex;flex-direction:column;gap:1rem;margin-top:0.5rem;">
+            <div>
+              <div class="work-title">🏅 Dean's List</div>
+              <div class="work-co">George Brown College</div>
+              <div class="work-dates">2024–2025</div>
+            </div>
+            <div>
+              <div class="work-title">📜 Web Development Bootcamp</div>
+              <div class="work-co">Udemy Certificate</div>
+              <div class="work-dates">January 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-name">Libareo <span>Barbour</span></div>
+      <div class="footer-copy">George Brown College &nbsp;·&nbsp; Computer Programming &nbsp;·&nbsp; 2025</div>
+      <div class="footer-links">
+        <a href="https://github.com/Libareo13" target="_blank">GitHub</a>
+        <a href="#hero">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a id="btt" href="#hero" title="Back to top">↑</a>
+<style>@keyframes blink { 50% { opacity: 0; } }</style>
+<script src="js/script.js"></script>
+</body>
+</html>
